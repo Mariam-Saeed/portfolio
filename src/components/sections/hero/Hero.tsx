@@ -24,7 +24,7 @@ export function Hero() {
           href={cvPdfPath}
           target="_blank"
           rel="noopener noreferrer"
-          className="mt-4 inline-flex items-center gap-1.5 py-1 text-sm font-medium text-accent outline-offset-4 hover:text-foreground focus-visible:text-foreground focus-visible:outline-2 focus-visible:outline-accent sm:mt-6"
+          className="mt-4 inline-flex items-center gap-1.5 py-1 text-sm font-medium text-accent outline-offset-4 lg:hover:text-foreground focus-visible:text-foreground focus-visible:outline-2 focus-visible:outline-accent sm:mt-6"
         >
           <span className="underline decoration-current/50 underline-offset-4">
             View CV

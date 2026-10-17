@@ -71,7 +71,7 @@ export function Header() {
             href="#hero"
             onClick={handleSectionClick}
             aria-label={`${siteConfig.name} home`}
-            className="w-fit font-serif text-xl leading-none font-normal outline-offset-8 hover:text-accent focus-visible:outline-2 focus-visible:outline-accent max-sm:shrink-0 max-sm:whitespace-nowrap motion-safe:transition-colors sm:text-3xl"
+            className="w-fit font-serif text-xl leading-none font-normal outline-offset-8 lg:hover:text-accent focus-visible:outline-2 focus-visible:outline-accent max-sm:shrink-0 max-sm:whitespace-nowrap motion-safe:transition-colors sm:text-3xl"
           >
             {siteConfig.name}
             <span className="text-accent" aria-hidden="true">
@@ -85,7 +85,7 @@ export function Header() {
                   <a
                     href={href}
                     onClick={handleSectionClick}
-                    className="inline-block py-1 outline-offset-4 hover:text-accent focus-visible:outline-2 focus-visible:outline-accent motion-safe:transition-colors"
+                    className="inline-block py-1 outline-offset-4 lg:hover:text-accent focus-visible:outline-2 focus-visible:outline-accent motion-safe:transition-colors"
                   >
                     {label}
                   </a>

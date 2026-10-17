@@ -26,7 +26,7 @@ export function ContributionRow({ contribution }: ContributionRowProps) {
         href={contribution.pullRequestUrl}
         target="_blank"
         rel="noopener noreferrer"
-        className="inline-flex min-h-11 w-fit items-center gap-1.5 rounded-sm py-1 text-sm text-accent outline-offset-4 hover:text-foreground focus-visible:text-foreground focus-visible:outline-2 focus-visible:outline-accent motion-safe:transition-colors lg:col-span-2 lg:justify-self-end"
+        className="inline-flex min-h-11 w-fit items-center gap-1.5 rounded-sm py-1 text-sm text-accent outline-offset-4 lg:hover:text-foreground focus-visible:text-foreground focus-visible:outline-2 focus-visible:outline-accent motion-safe:transition-colors lg:col-span-2 lg:justify-self-end"
       >
         <span className="underline underline-offset-4">{prNumber ? `PR #${prNumber}` : "View PR"}</span>
         <span aria-hidden="true" className="text-base">↗</span>

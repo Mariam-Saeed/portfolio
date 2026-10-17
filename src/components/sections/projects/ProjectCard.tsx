@@ -29,7 +29,7 @@ export function ProjectCard({ project, number }: ProjectCardProps) {
           alt={project.imageAlt}
           fill
           sizes="(min-width: 85.25rem) 35.5rem, (min-width: 80rem) calc(44vw - 2rem), (min-width: 64rem) calc(44vw - 1.5rem), (min-width: 40rem) 88vw, calc(100vw - 3rem)"
-          className="object-cover motion-safe:transition-transform motion-safe:duration-300 motion-safe:group-has-[a:is(:hover,:focus-visible)]/project:scale-105"
+          className="object-cover motion-safe:transition-transform motion-safe:duration-300 motion-safe:group-has-[a:focus-visible]/project:scale-105 lg:motion-safe:[@media(hover:hover)]:group-has-[a:hover]/project:scale-105"
         />
       </Link>
 
@@ -46,7 +46,7 @@ export function ProjectCard({ project, number }: ProjectCardProps) {
             target="_blank"
             rel="noopener noreferrer"
             aria-labelledby={`${headingId} ${headingId}-new-tab`}
-            className="inline-flex min-h-11 max-w-full items-baseline gap-1.5 rounded-sm outline-offset-4 group-has-[a:is(:hover,:focus-visible)]/project:text-accent focus-visible:outline-2 focus-visible:outline-accent motion-safe:transition-colors motion-safe:duration-300"
+            className="inline-flex min-h-11 max-w-full items-baseline gap-1.5 rounded-sm outline-offset-4 group-has-[a:focus-visible]/project:text-accent lg:[@media(hover:hover)]:group-has-[a:hover]/project:text-accent focus-visible:outline-2 focus-visible:outline-accent motion-safe:transition-colors motion-safe:duration-300"
           >
             <span className="min-w-0 wrap-break-word">{project.title}</span>
             <svg
@@ -58,7 +58,7 @@ export function ProjectCard({ project, number }: ProjectCardProps) {
               strokeLinejoin="round"
               aria-hidden="true"
               focusable="false"
-              className="size-5 shrink-0 self-center text-accent motion-safe:transition-transform motion-safe:duration-300 motion-safe:group-has-[a:is(:hover,:focus-visible)]/project:translate-x-0.5 motion-safe:group-has-[a:is(:hover,:focus-visible)]/project:-translate-y-0.5"
+              className="size-5 shrink-0 self-center text-accent motion-safe:transition-transform motion-safe:duration-300 motion-safe:group-has-[a:focus-visible]/project:translate-x-0.5 lg:motion-safe:[@media(hover:hover)]:group-has-[a:hover]/project:translate-x-0.5 motion-safe:group-has-[a:focus-visible]/project:-translate-y-0.5 lg:motion-safe:[@media(hover:hover)]:group-has-[a:hover]/project:-translate-y-0.5"
             >
               <path d="M7 17 17 7M7 7h10v10" />
             </svg>

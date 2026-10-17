@@ -82,7 +82,7 @@ export function Footer() {
                 aria-label={label}
                 target={external ? "_blank" : undefined}
                 rel={external ? "noopener noreferrer" : undefined}
-                className="flex h-11 w-8 items-center justify-center rounded-sm outline-offset-2 hover:text-accent focus-visible:text-accent focus-visible:outline-2 focus-visible:outline-accent motion-safe:transition-colors"
+                className="flex h-11 w-8 items-center justify-center rounded-sm outline-offset-2 lg:hover:text-accent focus-visible:text-accent focus-visible:outline-2 focus-visible:outline-accent motion-safe:transition-colors"
               >
                 {icon}
               </a>

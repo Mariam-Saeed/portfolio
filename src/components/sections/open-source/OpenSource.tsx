@@ -21,7 +21,7 @@ export function OpenSource() {
           href={siteConfig.socials.github}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex min-h-11 items-center gap-1.5 rounded-sm text-sm text-accent outline-offset-4 hover:text-foreground focus-visible:outline-2 focus-visible:outline-accent motion-safe:transition-colors"
+          className="inline-flex min-h-11 items-center gap-1.5 rounded-sm text-sm text-accent outline-offset-4 lg:hover:text-foreground focus-visible:outline-2 focus-visible:outline-accent motion-safe:transition-colors"
         >
           <span className="underline underline-offset-4">
             View GitHub profile
