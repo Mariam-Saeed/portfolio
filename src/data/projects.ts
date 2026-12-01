@@ -59,7 +59,7 @@ export const projects: Project[] = [
     year: 2025,
     company: "Ntsal",
     description:
-      "Digital archive for Egyptian painter Chafik Charobim, with bilingual support and category-based artwork filtering.",
+      "Digital archive for Egyptian artist Chafik Charobim, with bilingual support and category-based artwork filtering.",
     image: "/images/projects/chafik-charobim.jpeg",
     imageAlt:
       "Chafik Charobim archive homepage with an artist biography and portrait, landscape, and seascape paintings.",
